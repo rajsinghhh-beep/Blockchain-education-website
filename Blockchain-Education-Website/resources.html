@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Learning Resources</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Blockchain Learning Resources</h1>
+        <p>Test Your Knowledge and Learn More</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="basics.html">Basics</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="applications.html">Applications</a>
+        <a href="resources.html">Resources</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 class="section-title">Learning Resources</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Blockchain Basics</h3>
+                <p>Learn the meaning and working of blockchain technology.</p>
+                <button onclick="showInfo('Blockchain stores information in connected blocks.')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Blocks and Transactions</h3>
+                <p>Understand how blocks and transactions work.</p>
+                <button onclick="showInfo('Blocks store transaction details and connect with previous blocks.')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Blockchain Applications</h3>
+                <p>Explore blockchain uses in different industries.</p>
+                <button onclick="showInfo('Blockchain is used in banking, healthcare, education and supply chains.')">
+                    Learn More
+                </button>
+            </div>
+
+        </div>
+
+        <div class="info-box" id="information">
+            Click on Learn More to see information.
+        </div>
+
+        <h2 class="section-title">Blockchain Quiz</h2>
+
+        <div class="quiz">
+
+            <form id="quizForm">
+
+                <p>1. What is a blockchain?</p>
+
+                <input type="radio" name="q1" value="a">
+                A. A digital record system
+                <br>
+
+                <input type="radio" name="q1" value="b">
+                B. A computer game
+                <br>
+
+                <input type="radio" name="q1" value="c">
+                C. A drawing tool
+                <br><br>
+
+                <p>2. What does a block store?</p>
+
+                <input type="radio" name="q2" value="a">
+                A. Only pictures
+                <br>
+
+                <input type="radio" name="q2" value="b">
+                B. Transaction information
+                <br>
+
+                <input type="radio" name="q2" value="c">
+                C. Music files
+                <br><br>
+
+                <p>3. Which technology connects blocks?</p>
+
+                <input type="radio" name="q3" value="a">
+                A. Paint
+                <br>
+
+                <input type="radio" name="q3" value="b">
+                B. Calculator
+                <br>
+
+                <input type="radio" name="q3" value="c">
+                C. Cryptography
+                <br><br>
+
+                <button type="submit">Submit Quiz</button>
+
+            </form>
+
+            <p id="result"></p>
+
+        </div>
+
+        <h2 class="section-title">Feedback Form</h2>
+
+        <div class="info-box">
+
+            <form id="feedbackForm">
+
+                <label>Your Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label>Your Feedback:</label>
+                <textarea id="feedback" placeholder="Write your feedback"></textarea>
+
+                <button type="submit">Submit Feedback</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Blockchain Education Website</p>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+
+</body>
+</html>

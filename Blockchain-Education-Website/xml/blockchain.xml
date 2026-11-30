@@ -1,0 +1,42 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<blockchain>
+
+    <introduction>
+        <name>Blockchain Technology</name>
+        <definition>
+            Blockchain is a digital technology that stores
+            information in connected blocks.
+        </definition>
+    </introduction>
+
+    <features>
+        <feature>Security</feature>
+        <feature>Transparency</feature>
+        <feature>Decentralization</feature>
+    </features>
+
+    <types>
+        <type>Public Blockchain</type>
+        <type>Private Blockchain</type>
+        <type>Consortium Blockchain</type>
+    </types>
+
+    <applications>
+        <application>Banking</application>
+        <application>Healthcare</application>
+        <application>Education</application>
+        <application>Supply Chain</application>
+        <application>Digital Identity</application>
+    </applications>
+
+    <block>
+        <block_number>1</block_number>
+        <timestamp>2026-11-29</timestamp>
+        <data>Transaction Information</data>
+        <hash>ABC123</hash>
+        <previous_hash>0</previous_hash>
+    </block>
+
+</blockchain>
